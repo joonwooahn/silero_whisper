@@ -54,7 +54,7 @@ from rclpy.node import Node
 from silero_vad import get_speech_timestamps
 from std_msgs.msg import String
 
-KEYWORDS: List[str] = ["start", "stop", "pick", "place", "move", "rotate"]
+KEYWORDS: List[str] = ["start", "stop", "pick", "place", "move", "rotate", "cut"]
 SIMILARITY_THRESHOLD = 0.5  # 0.78
 RATE = 16_000
 CHUNK = 1024  # 약 64ms
