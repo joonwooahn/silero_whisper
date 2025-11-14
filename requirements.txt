@@ -1,0 +1,6 @@
+numpy>=1.22.0
+PyAudio>=0.2.13
+torch>=2.1.0
+torchaudio>=2.1.0
+openai-whisper>=20231117
+silero-vad>=5.1.0
